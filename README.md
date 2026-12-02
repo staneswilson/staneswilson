@@ -51,12 +51,12 @@ I am interested in contributing to open source projects where backend engineerin
 ## GitHub Insights
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=staneswilson&theme=github_dark&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub stats for Stanes Wilson, backend developer focused on AI and data science" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=staneswilson&theme=github_dark&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub stats for Stanes Wilson" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=staneswilson&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak for Stanes Wilson" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=staneswilson&theme=github_dark&show_icons=true&hide_border=true&layout=compact" alt="Top programming languages used by Stanes Wilson" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=staneswilson&theme=github_dark&show_icons=true&hide_border=true&layout=compact" alt="Top programming languages used by Stanes Wilson" />
 </p>
 
 ## Connect
